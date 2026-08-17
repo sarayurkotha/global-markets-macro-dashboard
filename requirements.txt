@@ -1,0 +1,6 @@
+pandas
+openpyxl
+yfinance
+requests
+google-genai
+python-dotenv
